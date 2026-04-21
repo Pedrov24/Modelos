@@ -1,0 +1,10 @@
+# Instale torch/torchvision separadamente para escolher a wheel CUDA correta.
+accelerate>=0.33.0
+huggingface_hub>=0.24.0
+nvidia-ml-py>=12.560.30
+pillow>=10.4.0
+protobuf>=5.27.0
+psutil>=5.9.8
+safetensors>=0.4.5
+sentencepiece>=0.2.0
+transformers>=4.56.0

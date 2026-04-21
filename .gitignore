@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+
+# Benchmark outputs
+outputs/logs/*
+outputs/results/*
+!outputs/logs/.gitkeep
+!outputs/results/.gitkeep
+
+# Local input images
+data/input_images/*
+!data/input_images/.gitkeep
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

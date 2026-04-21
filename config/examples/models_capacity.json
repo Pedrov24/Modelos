@@ -1,0 +1,47 @@
+{
+  "benchmark": {
+    "image_dir": "data/input_images",
+    "output_dir": "outputs/results",
+    "log_dir": "outputs/logs",
+    "recursive": false,
+    "extensions": [
+      ".jpg",
+      ".jpeg",
+      ".png"
+    ],
+    "prompt": "Descreva a imagem em texto natural e extraia qualquer texto visivel. Preserve nomes, datas, numeros, valores e detalhes importantes da cena quando existirem.",
+    "monitor_interval_ms": 50,
+    "max_images": null,
+    "clear_cuda_cache_between_models": true
+  },
+  "generation_defaults": {
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "temperature": 0.0,
+    "num_beams": 1
+  },
+  "models": [
+    {
+      "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "runner": "image_to_text",
+      "enabled": true,
+      "dtype": "float16",
+      "placement": "single_device",
+      "trust_remote_code": false,
+      "generation": {
+        "max_new_tokens": 256
+      }
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "runner": "image_to_text",
+      "enabled": true,
+      "dtype": "float16",
+      "placement": "single_device",
+      "trust_remote_code": false,
+      "generation": {
+        "max_new_tokens": 256
+      }
+    }
+  ]
+}
